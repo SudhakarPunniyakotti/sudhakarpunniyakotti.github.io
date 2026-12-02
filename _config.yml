@@ -1,0 +1,43 @@
+# Site settings — edit these
+title: Sudhakar Punniyakotti
+description: "Turning tokens into working software."
+author: Sudhakar Punniyakotti
+url: "https://sudhakarpunniyakotti.github.io"
+baseurl: ""
+
+# Footer / header links (leave blank to hide)
+github_username: SudhakarPunniyakotti
+linkedin_username: psudhakars
+twitter_username: ""
+
+# Build settings (all supported natively by GitHub Pages)
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Defaults so posts don't need to repeat `layout: post`
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - raw/
